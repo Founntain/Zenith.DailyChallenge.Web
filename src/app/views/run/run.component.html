@@ -169,9 +169,88 @@
           </div>
         </div>
       </div>
+      <div class="run-stats-row">
+        <div class="stat-box splits">
+          <div class="title">Splits</div>
+          <div class="stat-rows">
+            @let split = splits();
+
+            @if((split?.platformOfTheGodsReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Platform of the Gods:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.platformOfTheGodsReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+            @if((split?.corruptionReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Corruption:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.corruptionReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.coreReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Core:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.coreReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.laboratoryReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Laboratory:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.laboratoryReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.officesReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Offices:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.officesReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.officesReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Museum:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.museumReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.arenaReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Arena:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.arenaReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.casinoReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Casino:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.casinoReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+
+            @if((split?.hotelReachedAt ?? 0) > 0){
+              <div class="row">
+                <span class="stat">Hotel:</span>
+                <span class="dots"></span>
+                <span class="value split"> {{splits()!.hotelReachedAt | date:'m:ss'}}</span>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
     </div>
 
-    <span class="boldText centerText flexStretch subtleText" style="margin: auto" > played {{run()!.playedAt | date:'medium'}}</span>
+    <span class="boldText centerText flexStretch subtleText" style="margin: auto;" > played {{run()!.playedAt | date:'medium'}}</span>
   </div>
 } @else {
   <div class="flexContainer centerText verticalCenter">

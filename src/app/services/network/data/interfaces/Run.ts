@@ -53,7 +53,19 @@ export interface DetailedRun extends Run {
   id: string
 }
 
+export interface DetailedSlits{
+  hotelReachedAt: number;
+  casinoReachedAt: number;
+  arenaReachedAt: number;
+  museumReachedAt: number;
+  officesReachedAt: number;
+  laboratoryReachedAt: number;
+  coreReachedAt: number;
+  corruptionReachedAt: number;
+  platformOfTheGodsReachedAt: number;
+}
+
 export interface RunResponse {
   run: DetailedRun,
-  split: Splits,
+  split: DetailedSlits,
 }

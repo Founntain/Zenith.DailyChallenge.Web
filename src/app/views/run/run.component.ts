@@ -9,13 +9,19 @@ import {DatePipe} from '@angular/common';
 import {MatIcon} from '@angular/material/icon';
 import {rxResource} from '@angular/core/rxjs-interop';
 import {map} from 'rxjs';
+import {MatExpansionPanel, MatExpansionPanelHeader, MatExpansionPanelTitle} from '@angular/material/expansion';
+import {MatRipple} from '@angular/material/core';
 
 @Component({
   selector: 'app-run',
   imports: [
     MatTooltip,
     DatePipe,
-    MatIcon
+    MatIcon,
+    MatExpansionPanel,
+    MatExpansionPanelHeader,
+    MatExpansionPanelTitle,
+    MatRipple
   ],
   templateUrl: './run.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,

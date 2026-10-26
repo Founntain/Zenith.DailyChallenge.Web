@@ -1,4 +1,5 @@
 @use '../../../styling/colors' as *;
+@use '../../../styling/splits' as *;
 @use '../../../styles' as *;
 @use '../../../styling/base' as base;
 
@@ -6,6 +7,8 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
+
+
 
   .run-header{
     display: flex;
@@ -140,7 +143,6 @@
           }
         }
 
-
         &.attack{
           border-image: linear-gradient(145deg, orangered, #ffb347) 1;
         }
@@ -160,11 +162,16 @@
         &.rank{
           border-image: linear-gradient(145deg, gold, #fff3a3) 1;
         }
+
+        &.splits{
+          border-image: linear-gradient(145deg,
+          $core-color,
+          $laboratory-color) 1;
+        }
       }
     }
   }
 }
-
 
 .share-btn{
   position: absolute;
