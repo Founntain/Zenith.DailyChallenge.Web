@@ -48,6 +48,11 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   animation: bannerPulse 2s ease-in-out infinite;
 
+  &.jolly-banner {
+    background: linear-gradient(135deg, #2563eb 0%, #60a5fa 50%, #2563eb 100%);
+    border-bottom: 2px solid #1d4ed8;
+  }
+
   .dev-banner-container {
     max-width: 1400px;
     margin: 0 auto;
@@ -69,6 +74,10 @@
       height: 20px;
       animation: iconBounce 1s ease-in-out infinite;
 
+      &.jolly-banner {
+        color: #ffffff;
+      }
+
       @include base.mobile {
         font-size: 18px;
         width: 18px;
@@ -83,12 +92,21 @@
       text-transform: uppercase;
       letter-spacing: 2px;
 
+      &.jolly-banner {
+        color: #ffffff;
+      }
+
       @include base.mobile {
         font-size: 12px;
         letter-spacing: 1px;
       }
     }
   }
+}
+
+.banner-link{
+  cursor: pointer;
+  text-decoration: underline;
 }
 
 @keyframes bannerPulse {

@@ -39,7 +39,7 @@
 
             <div class="stat-item border">
               <span class="subtle-text">Top Run</span>
-              <span class="numeric-stats big">{{roundNumber(data.topAltitude, 2).toLocaleString()}} M</span>
+              <span class="numeric-stats big" matTooltip="Total Climbed: {{(data.totalAltitude ?? 0).toLocaleString('en-us')}} M">{{roundNumber(data.topAltitude, 2).toLocaleString()}} M</span>
             </div>
 
             <div class="stat-item border">

@@ -26,6 +26,7 @@ export interface DailyDataNew {
   runs: number;
   topAltitude: number;
   topAltitudeWeekly: number;
+  totalAltitude: number;
   garbageSend: number;
   garbageCleared: number;
   kos: number;

@@ -1,5 +1,5 @@
 import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from '@angular/core';
-import {Router, NavigationEnd, RouterOutlet} from '@angular/router';
+import {Router, NavigationEnd, RouterOutlet, RouterLink} from '@angular/router';
 import {HeaderComponent} from './components/header/header.component';
 import {FooterComponent} from './components/footer/footer.component';
 import {MatDrawer, MatDrawerContainer} from '@angular/material/sidenav';
@@ -13,14 +13,13 @@ import {ZdcSessionService} from './services/zdc-session.service';
 import {MatIcon} from '@angular/material/icon';
 import {DailyChallenge} from './services/network/data/interfaces/DailyChallenge';
 import {CommunityChallenge} from './services/network/data/interfaces/CommunityChallenge';
-import {TodayCompletions} from './services/network/data/interfaces/TodayCompletions';
 import {ZenithService} from './services/network/zenith.service';
 import {ZenithUserService} from './services/network/zenith-user.service';
 import {WeeklyChallenge} from './services/network/data/interfaces/WeeklyChallenge';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, HeaderComponent, FooterComponent, MatDrawerContainer, MatDrawer, SideMenuComponent, MatIcon],
+  imports: [RouterOutlet, HeaderComponent, FooterComponent, MatDrawerContainer, MatDrawer, SideMenuComponent, MatIcon, RouterLink],
   templateUrl: './app.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.scss',
